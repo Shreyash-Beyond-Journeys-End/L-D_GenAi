@@ -93,3 +93,7 @@ curl -X POST localhost:8002/interview/evaluate -H "Content-Type: application/jso
 curl -X POST localhost:8002/interview/evaluate -H "Content-Type: application/json" \
   -d '{"topic":"Python","difficulty":"intermediate","question":"What is a decorator?","candidateAnswer":"A function that changes another function.","referenceAnswer":"A decorator is a function that takes a function and returns a new function that adds behaviour, applied with the @ syntax."}'
 ```
+
+## Screenshots
+
+Screenshots of the server and every test request above are in the [screenshots](screenshots) folder.

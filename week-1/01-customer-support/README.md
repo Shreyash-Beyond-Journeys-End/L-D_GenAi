@@ -88,3 +88,7 @@ curl -X POST localhost:8001/support/reply -H "Content-Type: application/json" \
 curl -X POST localhost:8001/support/reply -H "Content-Type: application/json" \
   -d '{"customerName":"Rahul","complaint":"Damaged item","tone":"angry"}'
 ```
+
+## Screenshots
+
+Screenshots of the server and every test request above are in the [screenshots](screenshots) folder.
