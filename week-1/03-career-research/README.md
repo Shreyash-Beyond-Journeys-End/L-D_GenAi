@@ -98,3 +98,7 @@ curl -X POST localhost:8003/career/analyze -H "Content-Type: application/json" \
 ```
 
 Search failure can be tested by putting a wrong `TAVILY_API_KEY` in `.env` - the API returns 502 or the answer says evidence is not available.
+
+## Screenshots
+
+Screenshots of the server and every test request above are in the [screenshots](screenshots) folder.

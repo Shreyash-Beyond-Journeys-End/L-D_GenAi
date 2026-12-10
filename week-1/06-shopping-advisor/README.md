@@ -88,3 +88,7 @@ curl -X POST localhost:8006/shopping/chat -H "Content-Type: application/json" -d
 # 8. empty prompt -> 400
 curl -X POST localhost:8006/shopping/chat -H "Content-Type: application/json" -d '{"prompt":""}'
 ```
+
+## Screenshots
+
+Screenshots of the server and every test request above are in the [screenshots](screenshots) folder.
